@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Connect an app · Recipe Planner</title>
+  <meta name="theme-color" content="#1f5b43">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .consent ul{margin:.25rem 0 1rem;padding-left:1.2rem}
+    .consent li{margin:.2rem 0}
+    .consent .who{font-size:.9rem;color:var(--muted);margin:.5rem 0 1rem}
+    .consent .warn{background:color-mix(in srgb,var(--danger) 12%,transparent);border-radius:8px;padding:.6rem .8rem;margin-bottom:1rem}
+  </style>
+</head>
+<body>
+  <div id="app" class="auth consent"><p class="boot">Loading…</p></div>
+  <noscript><p class="boot">This page needs JavaScript turned on.</p></noscript>
+  <script type="module" src="js/oauth-consent.js"></script>
+</body>
+</html>
